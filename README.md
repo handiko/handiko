@@ -12,6 +12,8 @@
 * [LoRa APRS Rx in GNU Radio](https://github.com/handiko/LoRa-APRS-RX-GNU-Radio)
 * [DMR Voice Receiver in GNU Radio](https://github.com/handiko/DMR-Voice-Receiver)
 * [GPS L1 C/A Receiver in GNU Radio](https://github.com/handiko/GPS-L1-CA-Rx)
+* [LTE Uplink SCFDMA Receiver](https://github.com/handiko/LTE-Uplink-SCFDMA-Rx)
+* [LTE Master Information Block QAM Receiver](https://github.com/handiko/LTE-MIB-QAM-Rx)
 
 <!--
 ## Let the Math Do the Heavy Lifting for You.
